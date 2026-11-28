@@ -68,6 +68,9 @@
   .tira a { display: block; text-decoration: none; }
   .tira img { width: 100%; height: auto; display: block; border-radius: 20px; border: 1px solid var(--linea); }
   .tira span { display: block; font-size: 13px; color: var(--tinta-2); margin-top: 7px; }
+  /* Tablet en horizontal: capturas apaisadas, más anchas y con menos radio. */
+  .tira.ancha { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .tira.ancha img { border-radius: 12px; }
 
   .graficos { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin: 0 0 14px; }
   .graficos figure { margin: 0; }
@@ -194,6 +197,29 @@
     <a href="prensa/interfaz/buscar.png"><img src="prensa/interfaz-previa/buscar.png" alt="El buscador" loading="lazy" width="330" height="715"><span>Buscador</span></a>
     <a href="prensa/interfaz/favoritos.png"><img src="prensa/interfaz-previa/favoritos.png" alt="Favoritos" loading="lazy" width="330" height="715"><span>Favoritos</span></a>
     <a href="prensa/interfaz/region.png"><img src="prensa/interfaz-previa/region.png" alt="El selector de comunidad autónoma, en forma de rueda" loading="lazy" width="330" height="715"><span>Selector de región</span></a>
+  </div>
+
+  <hr>
+
+  <h2>En tablet</h2>
+  <p class="nota">
+    Desde la versión 1.1 Sonora tiene diseño propio para tablet, en vertical y en
+    horizontal. En horizontal el dial queda a un lado y se puede poner a la
+    izquierda o a la derecha. La pantalla tal cual, con una emisora sonando. A
+    2560×1600.
+  </p>
+  <div class="tira ancha">
+    <a href="prensa/tablet/h-dial.png"><img src="prensa/tablet-previa/h-dial.jpg" alt="El dial de Sonora en una tablet en horizontal" loading="lazy" width="640" height="400"><span>Dial</span></a>
+    <a href="prensa/tablet/h-listado.png"><img src="prensa/tablet-previa/h-listado.jpg" alt="Listado de emisoras junto al dial, en horizontal" loading="lazy" width="640" height="400"><span>Listado</span></a>
+    <a href="prensa/tablet/h-buscar-escribiendo.png"><img src="prensa/tablet-previa/h-buscar-escribiendo.jpg" alt="El buscador mostrando resultados mientras se escribe" loading="lazy" width="640" height="400"><span>Buscador</span></a>
+    <a href="prensa/tablet/h-favoritos.png"><img src="prensa/tablet-previa/h-favoritos.jpg" alt="Favoritos en una tablet en horizontal" loading="lazy" width="640" height="400"><span>Favoritos</span></a>
+    <a href="prensa/tablet/h-ajustes.png"><img src="prensa/tablet-previa/h-ajustes.jpg" alt="Ajustes, con la opción de elegir el lado del dial" loading="lazy" width="640" height="400"><span>Ajustes</span></a>
+  </div>
+  <div class="tira">
+    <a href="prensa/tablet/v-dial.png"><img src="prensa/tablet-previa/v-dial.jpg" alt="El dial de Sonora en una tablet en vertical" loading="lazy" width="400" height="640"><span>Dial, en vertical</span></a>
+    <a href="prensa/tablet/v-listado.png"><img src="prensa/tablet-previa/v-listado.jpg" alt="Listado de emisoras en vertical" loading="lazy" width="400" height="640"><span>Listado, en vertical</span></a>
+    <a href="prensa/tablet/v-buscar-escribiendo.png"><img src="prensa/tablet-previa/v-buscar-escribiendo.jpg" alt="El buscador en vertical, con el teclado" loading="lazy" width="400" height="640"><span>Buscador, en vertical</span></a>
+    <a href="prensa/tablet/v-favoritos.png"><img src="prensa/tablet-previa/v-favoritos.jpg" alt="Favoritos en vertical" loading="lazy" width="400" height="640"><span>Favoritos, en vertical</span></a>
   </div>
 
   <hr>
